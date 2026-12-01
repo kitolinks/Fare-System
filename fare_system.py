@@ -20,7 +20,7 @@ class Vehicle(ABC):
     def get_capacity(self):
         return self.__capacity
     
-    def set_capacity(self):
+    def set_capacity(self, capacity):
         if capacity > 0:
             self.__capacity = capacity
         else:
