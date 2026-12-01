@@ -20,7 +20,7 @@ class Vehicle(ABC):
     def get_capacity(self):
         return self.__capacity
     
-    def set_capacity(self):
+    def set_capacity(self, capacity):
         if capacity > 0:
             self.__capacity = capacity
         else:
@@ -35,7 +35,33 @@ class Vehicle(ABC):
         pass
 
 # ===== Jeepney class (Developer A) =====
+class Jeepney(Vehicle):
+    def __init__(self, plate_number, capacity, route):
+        super().__init__(plate_number, capacity)
+        self.__route = route
 
+    def get_route(self):
+        return self.__route
+
+    def set_route(self, route):
+        self.__route = route
+
+    def compute_fare(self, distance_km):
+        km = 0
+        fare = 0
+       
+        while km != distance_km:
+            if km <= 4:
+                fare += 13.00
+                km += 1
+            elif km > 4:
+                fare =+ 1.80
+                km += 1
+        return f'{km:.2f}'
+
+    def describe(self):
+        return f'Jeepney {self.get_plate_number()} | Route: {self.get_route()} | Seats; {self.get_capacity()}'
+    
 # ===== Tricycle class (Developer B) =====
 
 # ===== Test code (Part 6 only) =====
