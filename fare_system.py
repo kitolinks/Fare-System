@@ -82,7 +82,7 @@ class Tricycle(Vehicle):
         return fare
 
     def describe(self):
-        print(f"Tricycle {self.get_plate_number()}| Barangay: {self.get_barangay()}| Seats: {self.get_capacity()}")
+        return f'Tricycle {self.get_plate_number()} | Barangay: {self.get_barangay()} | Seats: {self.get_capacity()}'
 
 # ===== Test code (Part 6 only) =====
 jeep = Jeepney("NXT 4521", 22, "Cubao - Quiapo")
