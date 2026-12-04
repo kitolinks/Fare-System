@@ -1,5 +1,5 @@
 # CS3 Pair Assessment: Fare System
-# Authors: Joelliann B. Santander
+# Authors: Lourd Nathaniel Menor, Joelliann B. Santander
 # Section: 9-Sodium
 
 from abc import ABC, abstractmethod
