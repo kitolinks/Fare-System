@@ -57,7 +57,7 @@ class Jeepney(Vehicle):
             elif km > 4:
                 fare =+ 1.80
                 km += 1
-        return f'{fare:.2f}'
+        return fare
 
     def describe(self):
         return f'Jeepney {self.get_plate_number()} | Route: {self.get_route()} | Seats; {self.get_capacity()}'
@@ -82,7 +82,7 @@ class Tricycle(Vehicle):
         return fare
 
     def describe(self):
-        print(f"Tricycle {self.__plate_number}| Barangay: {self.__barangay}| Seats: {self.__capacity}")
+        print(f"Tricycle {self.get_plate_number()}| Barangay: {self.get_barangay()}| Seats: {self.get_capacity()}")
 
 # ===== Test code (Part 6 only) =====
 jeep = Jeepney("NXT 4521", 22, "Cubao - Quiapo")
