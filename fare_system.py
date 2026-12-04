@@ -53,11 +53,11 @@ class Jeepney(Vehicle):
         while km != distance_km:
             if km <= 4:
                 fare += 13.00
-                km += 1
+                break
             elif km > 4:
                 fare =+ 1.80
                 km += 1
-        return f'{km:.2f}'
+        return f'{fare:.2f}'
 
     def describe(self):
         return f'Jeepney {self.get_plate_number()} | Route: {self.get_route()} | Seats; {self.get_capacity()}'
